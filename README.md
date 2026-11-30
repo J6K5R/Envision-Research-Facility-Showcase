@@ -29,6 +29,14 @@ The project was developed as an independent game and is planned to be used as my
 - Level design
 - 3D environment creation
 
+## Code Samples
+
+Selected C++ implementations from the project, demonstrating gameplay
+logic and Unreal Engine systems.
+
+- [Elevator – Timeline Animation](Showcase/Elevator.md)
+- [Radio – Interaction State Management](Showcase/Radio.md)
+
 ## Screenshots
 ![Screenshots](Screenshots/Car.png)
 ![Screenshots](Screenshots/Outdoor.png)
